@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <title>Página de cadastramento</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="menu">
+
+    </div>
+    
+
+    <div id="corpo">
+        <h1>Cadastro de livro</h1>
+
+        <form action="cadastramento_livro.php" method="post">
+            <table>
+                <tr>
+                    <td colspan="2">
+                        <input placeholder="Título do livro" type="text" name="titulo">
+                    </td>
+                    <td>
+                        <input placeholder="Ano de publicação" type="text" name="ano_publicacao">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input placeholder="Autor" type="text" name="autor">
+                    </td>
+                    <td>
+                        <input placeholder="Editora" type="text" name="editora">
+                    </td>
+                    <td>
+                        <input placeholder="Gênero" type="text" name="genero">
+                    </td>
+                </tr>
+        
+              
+                <tr>
+                    <td colspan="3" align="right">
+                        <button  style="height: 30px; margin-right: 5px;" type="button" onclick="window.location.href='/arthurgermano3e/projeto_biblioteca/index.html' ">Página inicial</button>
+
+                        <input id="botao" type="submit" value="Cadastrar" style="width: 10%; cursor: pointer;">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>
